@@ -1,0 +1,96 @@
+2026-11-02 12:53:43,925 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-11-02 12:53:44,293 - INFO - HTTP Request: POST https://api.giga.chat/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-02 12:53:44,294 - INFO - ответ получен
+2026-11-02 12:53:50,695 - WARNING - Invalid credentials format. Please use only base64 credentials (Authorization data, not client secret!)
+2026-11-02 12:53:50,758 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 400 Bad Request"
+2026-11-02 12:53:55,921 - INFO - Программа запущена
+2026-11-02 12:53:55,921 - INFO - Получен запрос
+2026-11-02 12:53:55,921 - WARNING - Пользователь ввёл пустой текст
+2026-11-02 12:53:55,921 - ERROR - Не удалось обратиться к API
+2026-11-02 13:01:41,241 - INFO - Программа запущена
+2026-11-02 13:01:53,411 - INFO - Получен запрос
+2026-11-02 13:01:53,418 - INFO - Запрос отправлен
+2026-11-02 13:01:53,490 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-11-02 13:01:54,452 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-11-02 13:01:54,453 - INFO - Ответ получен
+2026-11-02 13:01:54,453 - INFO - Запрос к API выполнен успешно
+2026-11-02 13:11:04,307 - INFO - Программа запущена
+2026-11-02 13:23:51,110 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-11-02 13:23:51,735 - INFO - HTTP Request: POST https://api.giga.chat/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-02 13:23:51,736 - INFO - ответ получен
+2026-11-02 13:24:19,639 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-11-02 13:24:21,226 - INFO - HTTP Request: POST https://api.giga.chat/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-02 13:24:21,227 - INFO - ответ получен
+2026-11-02 14:57:46,128 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-11-02 14:57:46,728 - INFO - HTTP Request: POST https://api.giga.chat/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-02 14:57:46,729 - INFO - Ответ получен
+2026-11-11 15:16:40,318 - INFO - Программа запущена
+2026-11-11 15:16:45,441 - INFO - Получен пользовательский запрос
+2026-11-11 15:16:45,446 - INFO - Запрос отправлен
+2026-11-11 15:16:45,595 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-11-11 15:16:46,158 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-11-11 15:16:46,159 - INFO - Ответ получен
+2026-11-11 15:16:46,159 - INFO - Запрос к API выполнен успешно
+2026-11-18 10:34:13,577 - INFO - Программа запущена
+2026-12-01 09:33:31,902 - INFO - Программа запущена
+2026-12-01 09:33:34,771 - INFO - Получен пользовательский запрос
+2026-12-01 09:33:34,772 - INFO - Запрос отправлен
+2026-12-01 09:33:34,849 - ERROR - Ошибка API: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:1131)
+2026-12-01 09:37:31,188 - INFO - Программа запущена
+2026-12-01 09:37:33,450 - INFO - Получен пользовательский запрос
+2026-12-01 09:37:33,451 - INFO - Запрос отправлен
+2026-12-01 09:37:33,578 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-12-01 09:37:33,792 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:37:33,796 - INFO - Ответ получен
+2026-12-01 09:37:33,796 - INFO - Запрос к API выполнен успешно
+2026-12-01 09:38:48,678 - INFO - Получен пользовательский запрос
+2026-12-01 09:38:48,679 - INFO - Запрос отправлен
+2026-12-01 09:38:49,428 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:38:50,214 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:38:50,215 - INFO - Ответ получен
+2026-12-01 09:38:50,215 - INFO - Запрос к API выполнен успешно
+2026-12-01 09:39:19,711 - INFO - Получен пользовательский запрос
+2026-12-01 09:39:19,711 - INFO - Запрос отправлен
+2026-12-01 09:39:20,041 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:39:20,042 - INFO - Ответ получен
+2026-12-01 09:39:20,042 - INFO - Запрос к API выполнен успешно
+2026-12-01 09:39:33,001 - INFO - Получен пользовательский запрос
+2026-12-01 09:39:33,002 - INFO - Запрос отправлен
+2026-12-01 09:39:33,631 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:39:34,637 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:39:34,638 - INFO - Ответ получен
+2026-12-01 09:39:34,638 - INFO - Запрос к API выполнен успешно
+2026-12-01 09:39:34,638 - INFO - История обрезана
+2026-12-01 09:41:12,607 - INFO - Пользователь завершил работу
+2026-12-01 09:50:27,066 - INFO - Программа запущена
+2026-12-01 09:50:40,222 - INFO - Получен пользовательский запрос
+2026-12-01 09:50:40,222 - INFO - Запрос отправлен
+2026-12-01 09:50:40,350 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-12-01 09:50:40,683 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:50:40,683 - INFO - Ответ получен
+2026-12-01 09:50:40,683 - INFO - Запрос к API выполнен успешно
+2026-12-01 09:55:52,801 - INFO - Пользователь завершил работу
+2026-12-01 09:57:25,540 - INFO - Программа запущена
+2026-12-01 09:57:30,999 - INFO - Получен пользовательский запрос
+2026-12-01 09:57:30,999 - INFO - Запрос отправлен
+2026-12-01 09:57:31,114 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-12-01 09:57:31,566 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:57:31,570 - INFO - Ответ получен
+2026-12-01 09:57:31,570 - INFO - Запрос к API выполнен успешно
+2026-12-01 09:58:16,514 - INFO - Получен пользовательский запрос
+2026-12-01 09:58:16,514 - INFO - Запрос отправлен
+2026-12-01 09:58:16,703 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:58:17,501 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:58:17,502 - INFO - Ответ получен
+2026-12-01 09:58:17,502 - INFO - Запрос к API выполнен успешно
+2026-12-01 09:59:16,636 - INFO - Пользователь завершил работу
+2026-12-01 09:59:19,318 - INFO - Программа запущена
+2026-12-01 09:59:23,789 - INFO - Получен пользовательский запрос
+2026-12-01 09:59:23,789 - INFO - Запрос отправлен
+2026-12-01 09:59:23,917 - INFO - HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-12-01 09:59:24,118 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:59:24,823 - INFO - HTTP Request: POST https://api.giga.chat/v2/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 09:59:24,824 - INFO - Ответ получен
+2026-12-01 09:59:24,824 - INFO - Запрос к API выполнен успешно
+2026-12-01 10:36:20,594 - INFO - История диалога очищена
+2026-12-01 10:36:28,666 - INFO - Пользователь завершил работу
