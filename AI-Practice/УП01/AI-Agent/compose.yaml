@@ -1,0 +1,12 @@
+services:
+  ai-agent:
+    build: .
+    container_name: ai-agent
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
